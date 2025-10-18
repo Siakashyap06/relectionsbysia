@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sia — Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    :root{
+      --bg1:#1a2cff; --bg2:#ff3fd5; --accent:#fffb7d; --text:#fff;
+      font-family:'Press Start 2P',system-ui,sans-serif;
+    }
+    html,body{margin:0;height:100%;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text);}
+    .wrap{max-width:1000px;margin:0 auto;padding:24px;}
+    h1{font-size:20px;margin:10px 0 16px}
+    p{font-size:12px;line-height:1.6;opacity:.95}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+    .card{background:rgba(0,0,0,.35);border:2px solid var(--accent);padding:12px;border-radius:12px}
+    .card h3{font-size:14px;margin:0 0 8px}
+    .card p{font-size:11px;margin:0 0 10px}
+    .card a{display:inline-block;font-size:11px;padding:8px 10px;border:2px solid var(--accent);text-decoration:none;color:var(--text);border-radius:8px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .topbar a{font-size:11px;color:var(--text);text-decoration:none;border-bottom:2px solid var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <h1>Portfolio</h1>
+      <a href="../../index.html" target="_parent">← Back to Hub</a>
+    </div>
+
+    <p>Selected work from Reflections by Sia 🌸</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Photobooth (GitHub)</h3>
+        <p>Webcam snapshots & instant strip downloads.</p>
+        <a href="https://siakashyap06.github.io/Photoboothstrip/" target="_parent">Open</a>
+      </div>
+
+      <div class="card">
+        <h3>Project Example</h3>
+        <p>Replace this with your next project details.</p>
+        <a href="#" onclick="alert('Add your project link!')">Open</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
